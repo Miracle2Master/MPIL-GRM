@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+*.egg
+
+# IDE
+.vscode/
+.idea/
+
+# Data & outputs
+Dataset/
+result/
+saved_models/
+model/
+logger/
+*.log
+
+# System
+.DS_Store
+Thumbs.db
