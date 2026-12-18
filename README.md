@@ -1,13 +1,13 @@
-# TriPath-GRN
+# MPIL-GRN
 
-**TriPath-GRN** — A three-pathway graph contrastive learning model for gene regulatory network inference.
+**MPIL-GRN** — A three-pathway graph contrastive learning model for gene regulatory network inference.
 
 Uses a GCN + RGAT + Mamba triple-encoder architecture with cross-view contrastive loss (NT-Xent / InfoNCE) between node embeddings, designed to infer gene regulatory networks (GRNs) from single-cell transcriptomic data.
 
 ## Directory Structure
 
 ```
-TriPath-GRN/
+MPIL-GRN/
 ├── train.py                  # Training entry point
 ├── run_experience.sh         # Batch experiment script (multi-dataset × multi-run)
 ├── setup.py                  # Package installation file
@@ -71,8 +71,8 @@ pip install pyg_lib torch_scatter torch_sparse torch_cluster torch_spline_conv -
 # 4. Install other dependencies
 pip install numpy pandas scipy scikit-learn PyYAML tqdm
 
-# 5. Install TriPath-GRN (editable mode)
-cd /home/dell/Code/TriPath-GRN
+# 5. Install MPIL-GRN (editable mode)
+cd /home/dell/Code/MPIL-GRN
 pip install -e .
 ```
 
@@ -108,14 +108,14 @@ Supported datasets: `mDC`, `hESC`, `hHEP`, `mESC`, `mHSC-E`, `mHSC-GM`, `mHSC-L`
 ### 1. Single Run
 
 ```bash
-cd /home/dell/Code/TriPath-GRN
+cd /home/dell/Code/MPIL-GRN
 python train.py --param_file config/params.yml --dataset mDC --net_type STRING --gene_num 500 --seed 42
 ```
 
 ### 2. Batch Experiments
 
 ```bash
-cd /home/dell/Code/TriPath-GRN
+cd /home/dell/Code/MPIL-GRN
 bash run_experience.sh
 ```
 
